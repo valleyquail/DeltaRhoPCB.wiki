@@ -26,7 +26,7 @@ sent at once
 * Serial Wire Debug for the rp2040   
 * Wifi and Bluetooth support through the ESP32-S3
 
-## Power Estimates:
+## Power Estimates
 * The ESP32-S3 draws between 100mA and 300mA depending on Wifi Usage at 3.3V
 * The rp2040 draws approximately 80mA at 3.3V
 * The Raspberry Pi needs a consistent power supply of 2 amps at 5V

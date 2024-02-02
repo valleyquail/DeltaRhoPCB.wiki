@@ -1,0 +1,1 @@
+https://docs.ai-thinker.com/en/esp32-cam

@@ -7,8 +7,11 @@ Overall, the ESP32-S3 runs at a configurable clock rate between 80MHz and 240MHz
 
 It supports the Wifi standards as well as the Bluetooth standard.
 
+The Espressif documentation site gives much more detail about the overall chip framework and support:
+# Espressif Documetnation
+https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/index.html
 
-#Datasheet:
-`https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf`
+# Datasheet:
+https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
 
 ##

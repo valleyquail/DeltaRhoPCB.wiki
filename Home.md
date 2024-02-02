@@ -1,6 +1,6 @@
 Welcome to the DeltaRhoPCB wiki!
 
-This board is meant to be used as a platform for swarm robotics. The initial intent is to use the board with 3-wheeled omnidirectional delta-rho robots, but in theory, the board can support any number configurations depending on how the software is programmed. However, the main support and firmware (linked at the bottom) are under the assumption of using the board in a delta-rho configuration.
+This board is meant to be used as a platform for swarm robotics. The initial intent is to use the board with 3-wheeled omnidirectional delta-rho robots, but in theory, the board can support any number of configurations depending on how the software is programmed. However, the main support and firmware (linked at the bottom) are under the assumption of using the board in a delta-rho configuration.
  The board itself supports the following features:
 
 
@@ -21,12 +21,12 @@ This board is meant to be used as a platform for swarm robotics. The initial int
 * Communication between the ESP32-S3 and the rp2040 through a serial line
 * Communication between the ESP32-S3 and the ESP32-CAM using an SPI and a Handshake allowing at minimum 64 bytes of information to be 
 sent at once
-* Communication between the ESP32-S3 an the Raspberry Pi port through an SPI Connection
+* Communication between the ESP32-S3 and the Raspberry Pi port through an SPI Connection
 * Wifi and Bluetooth support through the ESP32-S3-Wroom-1 chip
 * Serial Wire Debug for the rp2040   
 * Wifi and Bluetooth support through the ESP32-S3
 
-Power Estimates:
+## Power Estimates:
 * The ESP32-S3 draws between 100mA and 300mA depending on Wifi Usage at 3.3V
 * The rp2040 draws approximately 80mA at 3.3V
 * The Raspberry Pi needs a consistent power supply of 2 amps at 5V
